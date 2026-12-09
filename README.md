@@ -9,7 +9,7 @@ Help an ecommerce business improve profitability and sales performance by identi
 
 ## Interactive Dashboard
 
-[Ecommerce Sales Dashboard](dashboard.png)
+![Ecommerce Sales Dashboard](dashboard.png)
 
 ## Key Metrics (KPIs)
 
